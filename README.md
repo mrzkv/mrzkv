@@ -1,6 +1,6 @@
 # Hi! I'm Timofey
 
-**Python Backend Developer** | 4+ years of experience
+**Software Engineer** | 4+ years of experience
 
 [![Telegram](https://img.shields.io/badge/Telegram-@Marzkv-blue?logo=telegram)](https://t.me/Marzkv)
 [![Email](https://img.shields.io/badge/Email-timofeygorev@mail.ru-red?logo=mail.ru)](mailto:timofeygorev@mail.ru)
